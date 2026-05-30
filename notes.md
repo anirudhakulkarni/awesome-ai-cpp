@@ -10,3 +10,11 @@ Keeping this for myself for now, rough and unsorted. Might clean it up later.
 - cline, aider, continue - all handle c++ fine, aider is git-native
 - codex cli, openhands, windsurf, devin
 - zed, qodo, tabnine, codegpt, augment
+
+## clangd / mcp code intel
+- felipeerias/clangd-mcp-server - bridges clangd to claude code, auto-detects bundled clangd (chromium scale). MPL2
+- oraios/serena - semantic mcp, 30+ langs, symbol-level edits
+- mpsm/mcp-cpp - rust, cmake + meson, needs clangd 20+  // verify version
+- tang-hi/clangd-mcp, ibuildrun/clangd-mcp, schuay/clangd-mcp  // 3 diff repos same name, annoying
+- isaacphi/mcp-language-server - generic LSP bridge
+- context7 - version-specific lib docs
