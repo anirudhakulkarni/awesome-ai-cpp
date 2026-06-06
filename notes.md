@@ -18,3 +18,12 @@ Keeping this for myself for now, rough and unsorted. Might clean it up later.
 - tang-hi/clangd-mcp, ibuildrun/clangd-mcp, schuay/clangd-mcp  // 3 diff repos same name, annoying
 - isaacphi/mcp-language-server - generic LSP bridge
 - context7 - version-specific lib docs
+
+## debugger mcps
+- lldb built-in (llvm upstream) - native mcp, most durable one
+- chatdbg (umass plasma) - llm inside gdb/lldb, `why` command
+- pansila/mcp_server_gdb - rust, gdb/mi, multi-session
+- stass/lldb-mcp - 20+ tools, watchpoints
+- signal-slot/mcp-gdb, smadi0x86/MDB-MCP, jtang613/gdb-mcp, Ipiano/gdb-mcp
+- openmcpgdb, tonyredondo/debugger-mcp-server (windbg+lldb), lisa.py
+// all single maintainer, sandbox these
