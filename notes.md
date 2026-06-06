@@ -27,3 +27,11 @@ Keeping this for myself for now, rough and unsorted. Might clean it up later.
 - signal-slot/mcp-gdb, smadi0x86/MDB-MCP, jtang613/gdb-mcp, Ipiano/gdb-mcp
 - openmcpgdb, tonyredondo/debugger-mcp-server (windbg+lldb), lisa.py
 // all single maintainer, sandbox these
+
+## fuzzing / vuln discovery
+- google/oss-fuzz-gen - llm fuzz-target gen, 160 c/c++ projects, found CVE-2024-9143 (openssl, ~20yr old)
+- oss-fuzz - the platform underneath
+- AIxCC 2025 finals: atlantis (1st, team atlanta, $4M), buttercup (2nd, ToB), theori (3rd). 86% found / 68% patched, ~$152/task
+- big sleep (google) - first ai-found real 0day, sqlite CVE-2025-6965. internal, no repo
+- aardvark (openai) - gpt5 security agent, private beta, 92% recall (their number)
+- baby-naptime - oss naptime clone
