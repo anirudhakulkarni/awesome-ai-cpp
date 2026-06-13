@@ -35,3 +35,11 @@ Keeping this for myself for now, rough and unsorted. Might clean it up later.
 - big sleep (google) - first ai-found real 0day, sqlite CVE-2025-6965. internal, no repo
 - aardvark (openai) - gpt5 security agent, private beta, 92% recall (their number)
 - baby-naptime - oss naptime clone
+
+## static analysis / review
+- codemender (deepmind) - finds + fixes + hardens c, 72 fixes upstreamed. no public repo
+- coderabbit - bundles clang-tidy in PR review, honors .clang-tidy
+- qodo pr-agent - oss core, generates tests for coverage gaps
+- github/codeql queries, semgrep-rules
+- codechecker (ericsson) - aggregator, NO native ai. wrap it?
+- protocolguard (ndss) - turns protocol bugs into assertions for fuzzers
