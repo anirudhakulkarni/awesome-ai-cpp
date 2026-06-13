@@ -43,3 +43,11 @@ Keeping this for myself for now, rough and unsorted. Might clean it up later.
 - github/codeql queries, semgrep-rules
 - codechecker (ericsson) - aggregator, NO native ai. wrap it?
 - protocolguard (ndss) - turns protocol bugs into assertions for fuzzers
+
+## c to rust
+- immunant/c2rust - canonical transpiler, unsafe rust out. first step in most pipelines
+- DARPA TRACTOR - the program, 150-program public test battery
+- syzygy (berkeley, NOT ToB) - llm + dynamic analysis, translated zopfli
+- crown - ownership analysis, raw ptr -> safe, scales ~500k loc
+- research: SACTOR, RustMap, VERT, C2SaferRust, ORBIT, EvoC2Rust
+// models still weak, ~19% single-shot on crust-bench
