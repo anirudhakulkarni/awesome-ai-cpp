@@ -60,3 +60,12 @@ Keeping this for myself for now, rough and unsorted. Might clean it up later.
 - crust-bench - 100 C repos -> safe rust, o3 19/100 single shot
 - clarc - code search from real c/c++ repos
 - cpp-ut-bench - 2653 code/test pairs
+
+## embedded / firmware
+- espressif esp-idf tools mcp (idf.py, v6+) + espressif docs mcp - first party
+- zephyr mcp server - in-tree, experimental
+- turbyho/fw-context-mcp - libclang -> sqlite index, local embeddings
+- horw/esp-mcp, shieldyguy/stm32-mcp, Adancurusul/serial-mcp-server
+- sheetsdata mcp - structured datasheet access, commercial
+- byteask embedded mcp - page-cited datasheet/register/protocol facts
+// datasheet + register grounding is thin, feels like an opportunity
