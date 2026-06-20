@@ -51,3 +51,12 @@ Keeping this for myself for now, rough and unsorted. Might clean it up later.
 - crown - ownership analysis, raw ptr -> safe, scales ~500k loc
 - research: SACTOR, RustMap, VERT, C2SaferRust, ORBIT, EvoC2Rust
 // models still weak, ~19% single-shot on crust-bench
+
+## benchmarks
+- multi-swe-bench (bytedance) - 128 C + 129 C++, models much worse on c/c++ than python. CC0
+- swe-bench multilingual - 300 tasks, 9 langs incl c/c++
+- secrepobench - 318 repo-level secure completion, gpt5 only 39.3%
+- cweval - functionality + security together, 31 CWEs
+- crust-bench - 100 C repos -> safe rust, o3 19/100 single shot
+- clarc - code search from real c/c++ repos
+- cpp-ut-bench - 2653 code/test pairs
