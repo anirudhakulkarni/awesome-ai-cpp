@@ -79,3 +79,28 @@ Keeping this for myself for now, rough and unsorted. Might clean it up later.
 - mrexodia/ida-pro-mcp - dominant IDA mcp, ~9k stars, MIT
 - LaurieWired/GhidraMCP - the ghidra one, tons of forks (pyghidra-mcp, bethington, OGhidra)
 - fosdickio/binary_ninja_mcp, radareorg/radare2-mcp, symgraph/GhidrAssist, jtsylve/re-mcp
+
+## ide
+- jetbrains junie (clion) - real c++ depth: gtest/catch2/cppunit, cmake, esp-idf/zephyr targets
+- jetbrains ai assistant, llama.vscode, llama.vim, codecompanion.nvim, llama-swap
+
+## skills
+- trailofbits/skills c-review - SARIF security review. also static-analysis / fix-review / constant-time
+- VoltAgent subagents (cpp-pro), qt agent-skills, cpp-pro skill
+
+## cuda / perf
+- kernelbench - 250 tasks, fast_p metric, models beat baseline <20%
+- cudabench, nvidia computeeval, tritonbench
+- sakana cuda engineer - initial 10-100x claims were reward-hacking (!)
+// c++ perf repair basically empty
+
+## docs / q&a
+- deusdata/codebase-memory-mcp - tree-sitter knowledge graph
+- clang-doc, tree-sitter-cpp
+// no good doxygen-native llm tool
+
+## refs (not tools)
+- anthropics/claudes-c-compiler - C compiler by 16 parallel claudes, booting linux kernel. wild
+- anthropic "building a c compiler with parallel claudes" writeup
+- cppcon 2025 hollman keynote; cppcon 2026 AI++ 101/201 classes
+- llama.cpp / ggml / whisper.cpp = "c++ FOR ai", different topic, keep separate
