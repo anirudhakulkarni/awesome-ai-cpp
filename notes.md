@@ -69,3 +69,13 @@ Keeping this for myself for now, rough and unsorted. Might clean it up later.
 - sheetsdata mcp - structured datasheet access, commercial
 - byteask embedded mcp - page-cited datasheet/register/protocol facts
 // datasheet + register grounding is thin, feels like an opportunity
+
+## build system mcps
+- hiono/mcp-cmake - cmake presets, SARIF/json diagnostics on failure
+- ibuildrun/cmake-mcp, David-Parry/build-scout
+- rizsotto/Bear - generates compile_commands.json for non-cmake
+
+## reverse engineering
+- mrexodia/ida-pro-mcp - dominant IDA mcp, ~9k stars, MIT
+- LaurieWired/GhidraMCP - the ghidra one, tons of forks (pyghidra-mcp, bethington, OGhidra)
+- fosdickio/binary_ninja_mcp, radareorg/radare2-mcp, symgraph/GhidrAssist, jtsylve/re-mcp
