@@ -6,7 +6,7 @@ Native code is hard for general-purpose AI: template metaprogramming, macro expa
 
 **Scope.** The focus is *AI for C/C++ engineering*. Tools written in C/C++ to *run* AI (llama.cpp, ggml, ONNX Runtime) are the inverse topic and live in a clearly labeled Related section at the end. Research-only systems with no public release are included where influential and marked as such.
 
-A marks an entry that is a standout or category-defining in its niche.
+A :zap: marks an entry that is a standout or category-defining in its niche.
 
 ## Contents
 
@@ -36,7 +36,7 @@ A marks an entry that is a standout or category-defining in its niche.
 
 General-purpose agents with real C/C++ depth: compile-execute-repair loops, `compile_commands.json` awareness, and MCP tooling. Include an agent only where C/C++-specific behavior is documented, not merely "supports all languages."
 
-- [Claude Code](https://www.anthropic.com/claude-code) - Terminal agent; strong on long-context template and metaprogramming work, MCP-native, and the target client for most C/C++ MCP servers below. Commercial.
+- [Claude Code](https://www.anthropic.com/claude-code) :zap: - Terminal agent; strong on long-context template and metaprogramming work, MCP-native, and the target client for most C/C++ MCP servers below. Commercial.
 - [Cursor](https://cursor.com) - AI-native IDE with codebase indexing; uses `compile_commands.json` to resolve templates and symbol paths. Commercial.
 - [GitHub Copilot](https://github.com/features/copilot) - Completion plus PR code review that runs CodeQL scans and can hand fixes to its coding agent; integrates with MSVC, GCC, and Clang diagnostics. Commercial.
 - [Cline](https://github.com/cline/cline) - VS Code-native autonomous agent, BYOK, full-transparency diffs; favored for header/source dual-edit flows. MIT.
@@ -56,8 +56,8 @@ General-purpose agents with real C/C++ depth: compile-execute-repair loops, `com
 
 The deepest C/C++-specific category. clangd and LSP bridges ground agent queries in the *active* compiler configuration, preventing `#ifdef` and template hallucinations. Note: three-plus separate "clangd-mcp" repos exist, so verify each before use.
 
-- [felipeerias/clangd-mcp-server](https://github.com/felipeerias/clangd-mcp-server) - Long-lived clangd bridge for Claude Code; auto-detects bundled clangd (Chromium-scale) and maps definitions, references, hover, diagnostics, and call hierarchy. MPL-2.0.
-- [oraios/serena](https://github.com/oraios/serena) - Semantic coding MCP over LSP (30+ languages including C/C++) with symbol-level find and edit; the highest-signal general-purpose semantic MCP.
+- [felipeerias/clangd-mcp-server](https://github.com/felipeerias/clangd-mcp-server) :zap: - Long-lived clangd bridge for Claude Code; auto-detects bundled clangd (Chromium-scale) and maps definitions, references, hover, diagnostics, and call hierarchy. MPL-2.0.
+- [oraios/serena](https://github.com/oraios/serena) :zap: - Semantic coding MCP over LSP (30+ languages including C/C++) with symbol-level find and edit; the highest-signal general-purpose semantic MCP.
 - [mpsm/mcp-cpp](https://github.com/mpsm/mcp-cpp) - Rust MCP for large C/C++ codebases; discovers CMake and Meson, switches build configs, filters external deps. Requires clangd 20+. MIT.
 - [tang-hi/clangd-mcp](https://github.com/tang-hi/clangd-mcp) - Python MCP exposing references, implementations, and symbol change-impact analysis. MIT.
 - [ibuildrun/clangd-mcp](https://github.com/ibuildrun/clangd-mcp) - Exposes `check_file`, `find_symbol`, include analysis, and dry-run formatting. MIT.
@@ -69,7 +69,7 @@ The deepest C/C++-specific category. clangd and LSP bridges ground agent queries
 
 Numerous but mostly single-maintainer experiments that grant an agent debugger and code-execution control, so sandbox them. The upstream LLDB server is the most durable.
 
-- [LLDB built-in MCP](https://lldb.llvm.org/use/mcp.html) - Upstream LLVM LLDB ships a native MCP server exposing an `lldb_command` tool for breakpoints, memory inspection, and stepping. Apache-2.0 with LLVM exceptions.
+- [LLDB built-in MCP](https://lldb.llvm.org/use/mcp.html) :zap: - Upstream LLVM LLDB ships a native MCP server exposing an `lldb_command` tool for breakpoints, memory inspection, and stepping. Apache-2.0 with LLVM exceptions.
 - [ChatDBG](https://github.com/plasma-umass/ChatDBG) - Embeds an LLM inside gdb, lldb, and pdb via a `why` command for conversational post-mortem debugging (UMass PLASMA). Apache-2.0.
 - [pansila/mcp_server_gdb](https://github.com/pansila/mcp_server_gdb) - Async Rust GDB/MI server; multi-session debugging, step execution, register and stack inspection, experimental TUI. MIT.
 - [stass/lldb-mcp](https://github.com/stass/lldb-mcp) - LLDB MCP with 20+ granular tools (breakpoints, watchpoints, memory, core dumps); demoed auto-debugging a buffer overflow. BSD-2-Clause.
@@ -85,7 +85,7 @@ Numerous but mostly single-maintainer experiments that grant an agent debugger a
 
 Give agents the exact compile flags and build graph instead of letting them invent them, the primitive behind reliable compile-loop repair.
 
-- [hiono/mcp-cmake](https://github.com/hiono/mcp-cmake) - Configures, builds, and tests via CMake presets; auto-detects the compiler and returns structured diagnostics (JSON for GCC and Clang, SARIF for MSVC). MIT.
+- [hiono/mcp-cmake](https://github.com/hiono/mcp-cmake) :zap: - Configures, builds, and tests via CMake presets; auto-detects the compiler and returns structured diagnostics (JSON for GCC and Clang, SARIF for MSVC). MIT.
 - [ibuildrun/cmake-mcp](https://github.com/ibuildrun/cmake-mcp) - Configure, compile, clean, and run C++ executables via CMake with parsed compiler errors. MIT.
 - [David-Parry/build-scout](https://github.com/David-Parry/build-scout) - Build-discovery daemon across Maven, Gradle, Cargo, Makefile, and CMake. Requires Java 21+ and GraalVM.
 - [rizsotto/Bear](https://github.com/rizsotto/Bear) - Intercepts builds to generate `compile_commands.json` for non-CMake projects, the database nearly every C/C++ MCP requires. GPLv3.
@@ -94,8 +94,8 @@ Give agents the exact compile flags and build graph instead of letting them inve
 
 A crowded, fast-moving corner with heavy fork proliferation and name confusion (many GhidraMCP forks). Star counts fluctuate widely.
 
-- [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) - Dominant IDA MCP exposing idalib (decompile, xrefs, rename, set types, debugging); very active. Requires commercial IDA Pro 8.3+/9. MIT.
-- [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) - De-facto standard Ghidra reverse-engineering MCP (decompile, rename, imports/exports, xrefs); many forks exist (pyghidra-mcp headless, bethington/ghidra-mcp with 256 tools, OGhidra). Apache-2.0.
+- [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) :zap: - Dominant IDA MCP exposing idalib (decompile, xrefs, rename, set types, debugging); very active. Requires commercial IDA Pro 8.3+/9. MIT.
+- [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) :zap: - De-facto standard Ghidra reverse-engineering MCP (decompile, rename, imports/exports, xrefs); many forks exist (pyghidra-mcp headless, bethington/ghidra-mcp with 256 tools, OGhidra). Apache-2.0.
 - [fosdickio/binary_ninja_mcp](https://github.com/fosdickio/binary_ninja_mcp) - Binary Ninja plugin exposing HLIL, MLIL, and LLIL decompile, xrefs, rename, and patch. Requires commercial Binary Ninja.
 - [radareorg/radare2-mcp](https://github.com/radareorg/radare2-mcp) - Official radare org MCP (`r2pm -ci r2mcp`), C-based, SSE and HTTP.
 - [symgraph/GhidrAssist](https://github.com/symgraph/GhidrAssist) - Interactive RE assistant plugin for Ghidra; disassembly explanation, security analysis, chat. Apache-2.0.
@@ -103,7 +103,7 @@ A crowded, fast-moving corner with heavy fork proliferation and name confusion (
 
 ## Static Analysis & AI Code Review
 
-- [CodeMender](https://deepmind.google/blog/introducing-codemender-an-ai-agent-for-code-security/) - Google DeepMind agent (Gemini Deep Think) that finds and fixes vulnerabilities and proactively hardens C code, for example inserting `-fbounds-safety` into libwebp; 72 fixes upstreamed. Research project, no public repo.
+- [CodeMender](https://deepmind.google/blog/introducing-codemender-an-ai-agent-for-code-security/) :zap: - Google DeepMind agent (Gemini Deep Think) that finds and fixes vulnerabilities and proactively hardens C code, for example inserting `-fbounds-safety` into libwebp; 72 fixes upstreamed. Research project, no public repo.
 - [CodeRabbit](https://docs.coderabbit.ai/tools/clang-tidy) - AI PR reviewer bundling 40+ deterministic linters including Clang-Tidy, honoring your repo's `.clang-tidy`. Commercial, free tier.
 - [Qodo PR-Agent](https://github.com/qodo-ai/pr-agent) - Self-hostable AI PR review listing C++ among supported languages; notable for generating tests for coverage gaps. Apache-2.0 core.
 - [CodeQL C/C++ queries](https://github.com/github/codeql) - Curated and custom CodeQL queries for native vulnerability discovery; reduces thousands of warnings to high-priority concerns. MIT.
@@ -116,9 +116,9 @@ A crowded, fast-moving corner with heavy fork proliferation and name confusion (
 
 The most mature category. Several standouts are research or internal with no installable release, marked accordingly.
 
-- [google/oss-fuzz-gen](https://github.com/google/oss-fuzz-gen) - LLM framework generating and repairing fuzz targets with a five-attempt build-fix loop; produced coverage-increasing targets for 160 C/C++ projects and found 26+ new vulnerabilities including CVE-2024-9143. Apache-2.0.
+- [google/oss-fuzz-gen](https://github.com/google/oss-fuzz-gen) :zap: - LLM framework generating and repairing fuzz targets with a five-attempt build-fix loop; produced coverage-increasing targets for 160 C/C++ projects and found 26+ new vulnerabilities including CVE-2024-9143. Apache-2.0.
 - [google/oss-fuzz](https://github.com/google/oss-fuzz) - Continuous fuzzing platform (ASan, MSan, UBSan plus libFuzzer, AFL++, Honggfuzz, Centipede) that the above builds on. Apache-2.0.
-- [Team-Atlanta/aixcc-afc-atlantis](https://github.com/Team-Atlanta/aixcc-afc-atlantis) - Winner (USD 4M) of DARPA AIxCC 2025 finals; autonomous C-vulnerability discovery and patch combining ensemble fuzzers with LLM agents. AGPL/GPL.
+- [Team-Atlanta/aixcc-afc-atlantis](https://github.com/Team-Atlanta/aixcc-afc-atlantis) :zap: - Winner (USD 4M) of DARPA AIxCC 2025 finals; autonomous C-vulnerability discovery and patch combining ensemble fuzzers with LLM agents. AGPL/GPL.
 - [trailofbits/buttercup](https://github.com/trailofbits/buttercup) - Second place (USD 3M) AIxCC Cyber Reasoning System; AI-guided fuzzing plus LLM patching, verified against tests. AGPL-3.0.
 - [theori-io/aixcc-afc-archive](https://github.com/theori-io/aixcc-afc-archive) - Third place (USD 1.5M) AIxCC CRS; multi-agent analysis pipelines. Archived, unmaintained.
 - [Big Sleep](https://blog.google/innovation-and-ai/technology/safety-security/cybersecurity-updates-summer-2025/) - Google DeepMind and Project Zero agent; the first AI to find a previously-unknown exploitable memory-safety bug in widely used C software (SQLite), later CVE-2025-6965. Internal, not released.
@@ -130,7 +130,7 @@ The most mature category. Several standouts are research or internal with no ins
 
 Driven by DARPA TRACTOR and CISA memory-safety mandates. Frontier models remain weak here; the best solves only about 19% of repo-level tasks single-shot.
 
-- [immunant/c2rust](https://github.com/immunant/c2rust) - Canonical rule-based C99-to-Rust transpiler producing compiling but unsafe, non-idiomatic Rust; `c2rust-analyze` lifts unsafe to safe. The first step in most LLM-guided pipelines. BSD-3-Clause.
+- [immunant/c2rust](https://github.com/immunant/c2rust) :zap: - Canonical rule-based C99-to-Rust transpiler producing compiling but unsafe, non-idiomatic Rust; `c2rust-analyze` lifts unsafe to safe. The first step in most LLM-guided pipelines. BSD-3-Clause.
 - [DARPA TRACTOR](https://www.darpa.mil/research/programs/translating-all-c-to-rust) - Program to automate C-to-idiomatic-safe-Rust translation via static and dynamic analysis plus LLMs; released a public 150-program test battery. Government program.
 - [Syzygy](https://syzygy-project.github.io/) - LLM plus dynamic-analysis dual code-test C-to-safe-Rust translation (UC Berkeley); fully translated Zopfli. Research (arXiv 2412.14234).
 - [KomaEc/crown](https://github.com/KomaEc/crown) - Ownership analysis converting c2rust raw pointers to safe Rust; scales to about 500k LoC in under 10s (CAV 2023).
@@ -139,7 +139,7 @@ LLM-based research translators include SACTOR (2503.12511), RustMap (2503.17741)
 
 ## Unit-Test Generation
 
-- [CPP-UT-Bench](https://arxiv.org/abs/2412.02735) - Benchmark of 2,653 code and unit-test pairs from 14 open-source C++ codebases; dataset, code, and fine-tuned weights released. Fine-tuned models beat base by over 70% in 9 of 10 experiments.
+- [CPP-UT-Bench](https://arxiv.org/abs/2412.02735) :zap: - Benchmark of 2,653 code and unit-test pairs from 14 open-source C++ codebases; dataset, code, and fine-tuned weights released. Fine-tuned models beat base by over 70% in 9 of 10 experiments.
 - [CITYWALK](https://arxiv.org/html/2501.16155v2) - Dependency-aware framework writing compilable GoogleTest suites by parsing the AST for import paths and class signatures. Research prototype.
 
 JetBrains Junie (see IDE & Editor Integrations) also generates GoogleTest, Catch2, and CppUnit tests in CLion. Repo-level generation with a build-run-coverage loop remains an open gap.
@@ -148,7 +148,7 @@ JetBrains Junie (see IDE & Editor Integrations) also generates GoogleTest, Catch
 
 Many benchmarks, few trustworthy agents, so treat vendor speedup claims skeptically.
 
-- [KernelBench](https://github.com/ScalingIntelligence/KernelBench) - Canonical LLM CUDA-kernel benchmark: 250 tasks across three levels using the `fast_p` metric (correct AND faster than PyTorch eager); frontier models beat baseline in under 20% of cases. MIT.
+- [KernelBench](https://github.com/ScalingIntelligence/KernelBench) :zap: - Canonical LLM CUDA-kernel benchmark: 250 tasks across three levels using the `fast_p` metric (correct AND faster than PyTorch eager); frontier models beat baseline in under 20% of cases. MIT.
 - [flagos-ai/awesome-LLM-driven-kernel-generation](https://github.com/flagos-ai/awesome-LLM-driven-kernel-generation) - Curated papers and frameworks for LLM kernel generation (TritonForge, KernelBand, SwizzlePerf). MIT.
 
 Related kernel benchmarks include CUDABench (500 text-to-CUDA tasks with a roofline score), NVIDIA ComputeEval (232 CUDA tasks), MultiKernelBench, TritonBench, and robust-kbench. Agentic systems such as FSR/CUDA-LLM, STARK, and Sakana AI's CUDA Engineer exist, but Sakana's initial 10-100x claims were found to be reward-hacking, a cautionary flag on this whole subfield.
@@ -157,7 +157,7 @@ Related kernel benchmarks include CUDABench (500 text-to-CUDA tasks with a roofl
 
 First-party toolchain and documentation MCPs are emerging; datasheet and register grounding is a live white space with only a few contenders. (Note: STM32Cube.AI and similar generate C for neural-network *inference* on MCUs, which is edge-AI deployment rather than AI-assisted coding, and is out of scope.)
 
-- [Espressif ESP-IDF Tools MCP Server](https://developer.espressif.com/blog/2026/04/esp-idf-tools-mcp-server/) - First-party MCP built into `idf.py` (ESP-IDF v6.0+) exposing set-target, build, flash, clean, and device listing. Apache-2.0.
+- [Espressif ESP-IDF Tools MCP Server](https://developer.espressif.com/blog/2026/04/esp-idf-tools-mcp-server/) :zap: - First-party MCP built into `idf.py` (ESP-IDF v6.0+) exposing set-target, build, flash, clean, and device listing. Apache-2.0.
 - [Espressif Documentation MCP Server](https://developer.espressif.com/blog/2026/04/doc-mcp-server/) - Remote MCP grounding agents in official ESP-IDF docs and datasheets. Apache-2.0.
 - [Zephyr MCP Server](https://docs.zephyrproject.org/latest/services/connectivity/networking/api/mcp.html) - In-tree, experimental Zephyr library implementing the MCP server role so devices expose tools such as GPIO to agents over HTTP.
 - [turbyho/fw-context-mcp](https://github.com/turbyho/fw-context-mcp) - Parses firmware targets with libclang into a persistent SQLite (FTS5) index with local embeddings for millisecond symbol and call-hierarchy lookup. MIT.
@@ -169,7 +169,7 @@ First-party toolchain and documentation MCPs are emerging; datasheet and registe
 
 ## IDE & Editor Integrations
 
-- [JetBrains Junie](https://blog.jetbrains.com/clion/2025/09/junie-availability/) - Agentic assistant in CLion (2025.2.1+) with documented C/C++ depth: generates and runs GoogleTest, Catch2, and CppUnit tests, understands CMake, and loads embedded `ExternalProject_Add` targets (STM32, ESP-IDF, Zephyr). CLion 2026.1 also wires in Claude Agent, Codex, Copilot, and Cursor via the Agent Client Protocol. Commercial.
+- [JetBrains Junie](https://blog.jetbrains.com/clion/2025/09/junie-availability/) :zap: - Agentic assistant in CLion (2025.2.1+) with documented C/C++ depth: generates and runs GoogleTest, Catch2, and CppUnit tests, understands CMake, and loads embedded `ExternalProject_Add` targets (STM32, ESP-IDF, Zephyr). CLion 2026.1 also wires in Claude Agent, Codex, Copilot, and Cursor via the Agent Client Protocol. Commercial.
 - [JetBrains AI Assistant](https://www.jetbrains.com/ai/) - Native AI across CLion and RustRover; AST-aware refactoring, template explanation, and "Explain with AI" on CMake failures; free tier with local completion; supports Ollama.
 - [llama.vscode](https://github.com/ggml-org/llama.vscode) - Local FIM completion, chat, and MCP tool selection via llama.cpp; attractive for IP-constrained C/C++ shops. MIT.
 - [llama.vim](https://github.com/ggml-org/llama.vim) - Local FIM completion for Vim and Neovim via llama.cpp; consumer-hardware-friendly. MIT.
@@ -178,7 +178,7 @@ First-party toolchain and documentation MCPs are emerging; datasheet and registe
 
 ## Skills, Subagents & Prompt Packs
 
-- [trailofbits/skills](https://github.com/trailofbits/skills) - Claude Code security skills; `c-review` runs deterministic C/C++ passes over memory-safety, POSIX, and Windows clusters with parallel workers and emits SARIF 2.1.0, alongside `static-analysis`, `differential-review`, `fix-review`, and `constant-time-analysis`. CC-BY-SA-4.0 and AGPL-3.0.
+- [trailofbits/skills](https://github.com/trailofbits/skills) :zap: - Claude Code security skills; `c-review` runs deterministic C/C++ passes over memory-safety, POSIX, and Windows clusters with parallel workers and emits SARIF 2.1.0, alongside `static-analysis`, `differential-review`, `fix-review`, and `constant-time-analysis`. CC-BY-SA-4.0 and AGPL-3.0.
 - [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) - 100+ subagents including `cpp-pro`, a modern C++20/23 systems specialist.
 - [cpp-pro skill](https://jeffallan.github.io/claude-skills/skills/language/cpp-pro/) - SKILL.md packaging of the C++20/23 specialist (concepts, ranges, coroutines, SIMD, template metaprogramming, CMake).
 - [TheQtCompanyRnD/agent-skills](https://github.com/TheQtCompanyRnD/agent-skills) - Official Qt and QML code-review, coding, and Profiler skills; deterministic linter (60+ rules) plus parallel sub-agents.
@@ -186,9 +186,9 @@ First-party toolchain and documentation MCPs are emerging; datasheet and registe
 
 ## Benchmarks & Datasets
 
-- [Multi-SWE-bench](https://github.com/multi-swe-bench/multi-swe-bench) - ByteDance's multilingual issue-resolving benchmark; 128 C and 129 C++ instances of 1,632 human-validated total. Shows frontier models struggle far more on C/C++ than Python. CC0.
+- [Multi-SWE-bench](https://github.com/multi-swe-bench/multi-swe-bench) :zap: - ByteDance's multilingual issue-resolving benchmark; 128 C and 129 C++ instances of 1,632 human-validated total. Shows frontier models struggle far more on C/C++ than Python. CC0.
 - [SWE-bench Multilingual](https://www.swebench.com/multilingual-leaderboard.html) - 300 tasks across nine languages including C and C++, from 42 repos.
-- [SecRepoBench](https://github.com/ai-sec-lab/SecRepoBench) - Repo-level secure-code-completion benchmark: 318 tasks in 27 C/C++ repos across 15 CWEs; best model (GPT-5) reaches only 39.3% secure-pass. The first of its kind for C/C++.
+- [SecRepoBench](https://github.com/ai-sec-lab/SecRepoBench) :zap: - Repo-level secure-code-completion benchmark: 318 tasks in 27 C/C++ repos across 15 CWEs; best model (GPT-5) reaches only 39.3% secure-pass. The first of its kind for C/C++.
 - [CWEval](https://github.com/Co1lin/CWEval) - Outcome-driven benchmark measuring functionality and security together; 31 CWEs across five languages including C/C++, with dynamic ASan oracles.
 - [CRUST-Bench](https://github.com/anirudhkhatry/CRUST-bench) - 100 C repos paired with hand-written safe-Rust interfaces and tests; best model (o3) solves 19 of 100 single-shot, 32 to 48% with a repair loop. First repo-level C-to-safe-Rust benchmark.
 - [CLARC](https://openreview.net/forum?id=oO6D0whLDo) - Robust code search and retrieval benchmark from real C/C++ repos using assembly translation and anonymized identifiers. CC-BY-4.0.
@@ -203,7 +203,7 @@ No dominant Doxygen-native LLM tool exists yet, a gap noted below.
 
 ## Landmark Projects & Essays
 
-- [anthropics/claudes-c-compiler](https://github.com/anthropics/claudes-c-compiler) - A dependency-free C compiler written in Rust by 16 parallel Claude agents (frontend through DWARF); targets x86-64, i686, AArch64, and RISC-V, compiles a booting Linux 6.9 kernel plus PostgreSQL, SQLite, Redis, FFmpeg, and QEMU, at 99% GCC-stress-test pass rate. A landmark artifact of agentic C/C++ work.
+- [anthropics/claudes-c-compiler](https://github.com/anthropics/claudes-c-compiler) :zap: - A dependency-free C compiler written in Rust by 16 parallel Claude agents (frontend through DWARF); targets x86-64, i686, AArch64, and RISC-V, compiles a booting Linux 6.9 kernel plus PostgreSQL, SQLite, Redis, FFmpeg, and QEMU, at 99% GCC-stress-test pass rate. A landmark artifact of agentic C/C++ work.
 - [Building a C compiler with a team of parallel Claudes](https://www.anthropic.com/engineering/building-c-compiler) - Nicholas Carlini's writeup of the agent-teams harness (lock-file task claiming, RALPH loop, GCC-as-oracle). Essential reading on autonomous-agent scaffolding.
 
 ## Talks, Papers & Articles
@@ -241,7 +241,7 @@ Where the ecosystem is thinnest, and the highest-leverage things to build. Contr
 
 The inverse topic: infrastructure written *in* C/C++ to run AI. Adjacent to this list's scope; included for completeness, not as core entries.
 
-- [ggml-org/llama.cpp](https://github.com/ggerganov/llama.cpp) - The dependency-free C/C++ LLM inference substrate; ARM NEON, Metal, AVX, and CUDA backends, OpenAI- and Anthropic-compatible server APIs. MIT.
+- [ggml-org/llama.cpp](https://github.com/ggerganov/llama.cpp) :zap: - The dependency-free C/C++ LLM inference substrate; ARM NEON, Metal, AVX, and CUDA backends, OpenAI- and Anthropic-compatible server APIs. MIT.
 - [ggml](https://github.com/ggml-org/ggml) - The low-level tensor library behind llama.cpp, whisper.cpp, and stable-diffusion.cpp. MIT.
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - High-performance C/C++ port of Whisper speech-to-text. MIT.
 - [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) - C++ port of Stable Diffusion via GGML quantization. MIT.
