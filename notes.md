@@ -104,3 +104,13 @@ Keeping this for myself for now, rough and unsorted. Might clean it up later.
 - anthropic "building a c compiler with parallel claudes" writeup
 - cppcon 2025 hollman keynote; cppcon 2026 AI++ 101/201 classes
 - llama.cpp / ggml / whisper.cpp = "c++ FOR ai", different topic, keep separate
+
+## gaps / stuff nobody built yet
+- clang-tidy / cppcheck mcp
+- bazel target-graph mcp
+- sanitizer (asan/ubsan/tsan) output parser mcp
+- higher-level "diagnose this crash / core dump" debugger agent
+- oss datasheet / register-map mcp
+- MISRA / AUTOSAR / CERT-C ai review
+- c++ perf repair + a benchmark for it
+- repo-level c++ test gen with build+run+coverage loop
