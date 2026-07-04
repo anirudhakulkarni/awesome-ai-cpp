@@ -14,7 +14,7 @@ Keeping this for myself for now, rough and unsorted. Might clean it up later.
 ## clangd / mcp code intel
 - felipeerias/clangd-mcp-server - bridges clangd to claude code, auto-detects bundled clangd (chromium scale). MPL2
 - oraios/serena - semantic mcp, 30+ langs, symbol-level edits
-- mpsm/mcp-cpp - rust, cmake + meson, needs clangd 20+  // verify version
+- mpsm/mcp-cpp - rust, cmake + meson, needs clangd 20+  (confirmed: clangd 20+)
 - tang-hi/clangd-mcp, ibuildrun/clangd-mcp, schuay/clangd-mcp  // 3 diff repos same name, annoying
 - isaacphi/mcp-language-server - generic LSP bridge
 - context7 - version-specific lib docs
