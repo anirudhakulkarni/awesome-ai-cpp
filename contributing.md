@@ -1,36 +1,25 @@
 # Contributing
 
-Thanks for helping keep this the best list of AI tools for C and C++.
-
 ## What belongs here
 
-Tools that use AI/LLMs to **write, understand, test, secure, or maintain C/C++ code**. General-purpose agents are welcome only with evidence of C/C++-specific behavior (MCP integration, test-framework support, CMake/build understanding), not merely "supports all languages."
+Tools that use AI/LLMs to write, understand, test, secure, or migrate C/C++ code. A general-purpose agent qualifies only if it has documented C/C++-specific behavior (MCP integration, CMake understanding, test-framework support), not just "supports every language."
 
-Out of scope: infrastructure written *in* C/C++ to *run* AI (llama.cpp, ggml, ONNX Runtime). A short, clearly-labeled **Related** section captures the most important of these; please don't expand it into a second awesome-cpp.
+C/C++ code written to *run* AI (llama.cpp and friends) is the reverse topic. It gets one short section, not a second awesome-cpp.
 
-## Entry format
-
-One line, in the section that fits best, kept roughly by signal/relevance:
+## Format
 
 ```
-- [Name](https://link) - One-sentence description ending with a period. License or access note.
+- [Name](https://link) - What it does and why it's here, one sentence.
 ```
 
-- Start the description with a capital letter; end with a period.
-- Say what it *does* and why it belongs (the C/C++-specific behavior), not that it is "best."
-- Tag research-only tools ("Research, no public repo"), commercial tools, and experimental/single-maintainer projects honestly.
-- Prefer the primary GitHub/vendor source over aggregator directories (LobeHub, Playbooks, etc.).
+Say what it does, not that it's the best. If it's research-only, commercial-only, or single-maintainer, say so in the sentence rather than a separate tag.
 
-## Quality bar
+## Before opening a PR
 
-- Working link; a public repo with a commit in the last ~6 months or a tagged release (otherwise it may be moved to an experimental note).
-- No vendor "AI" claim without a repo or docs to back it.
-- Fixing name confusion (e.g. duplicate clangd-mcp / GhidraMCP forks) is very welcome; collapse to a canonical entry with alternatives noted.
+- Link works, and the project has a commit or release in the last ~6 months.
+- If you're adding to a category that already has 4+ similar entries, consider whether it's genuinely distinct or should be folded into an existing line ("a few similar tools also exist: X, Y").
+- Run `npx awesome-lint` and fix what it flags.
 
-## Filling a gap
+## Best PRs
 
-Built something in the [Gaps & Wanted](README.md#gaps--wanted) list? Open a PR; those are the highest-value additions.
-
-## How to submit
-
-Open a pull request editing `README.md`. Run `npx awesome-lint` locally first; keep the table of contents in sync with headings.
+Anything that closes an item in [Gaps](README.md#gaps), or that catches something wrong or outdated in an existing entry.
