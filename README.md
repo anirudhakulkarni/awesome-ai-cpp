@@ -155,4 +155,4 @@ The reverse of everything above: C/C++ code that *runs* AI, not tools that help 
 
 ---
 
-Corrections and additions welcome, see [contributing.md](contributing.md). CC0, see [license](license).
+Corrections and additions welcome, see [contributing.md](contributing.md). CC0, see [license](license). Community members are expected to follow the [code of conduct](code_of_conduct.md).
