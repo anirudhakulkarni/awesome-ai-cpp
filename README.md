@@ -1,3 +1,5 @@
+
+
 # Awesome AI for C and C++ [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > AI and LLM tools for writing, debugging, securing, and migrating C and C++ code.
@@ -155,4 +157,4 @@ The reverse of everything above: C/C++ code that *runs* AI, not tools that help 
 
 ---
 
-Corrections and additions welcome, see [contributing.md](contributing.md). CC0, see [license](license). Community members are expected to follow the [code of conduct](code_of_conduct.md).
+Corrections and additions welcome, see [contributing.md](contributing.md). CC0, see [license](license). Community members are expected to follow the [code of conduct](code_of_conduct.md). Please run `npx awesome-lint` locally and fix any flagged issues before submitting your PR.
