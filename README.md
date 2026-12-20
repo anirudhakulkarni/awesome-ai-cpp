@@ -30,6 +30,7 @@ clangd bridges keep an agent grounded in the actual compiler config, which is wh
 - [mpsm/mcp-cpp](https://github.com/mpsm/mcp-cpp) - Handles CMake and Meson, multi-project aware, needs clangd 20+.
 - A few other "clangd-mcp" repos exist under different owners (tang-hi, schuay, ibuildrun) with overlapping scope and less activity; the two above are the ones worth trying first.
 - [Context7](https://github.com/upstash/context7) - Version-pinned library docs so agents quote the right API, not whatever they remember.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Debuggers (GDB / LLDB MCP)
 
